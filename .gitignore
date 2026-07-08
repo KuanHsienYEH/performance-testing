@@ -1,0 +1,11 @@
+__pycache__/
+   test_file.txt
+   log.txt
+   *.csv
+   .DS_Store
+
+test_file.txt
+log.txt
+*.csv
+*.pdf
+.DS_Store
